@@ -28,9 +28,10 @@ Computer Science and Engineering graduate from AUST, Dhaka, looking for a **Juni
 ## Projects
 
 - [StudyRoute](https://github.com/NoobCrow/StudyRoute)
-- [EDokan](https://github.com/NoobCrow/Project-CSE-2200)
-- [Portfolio](https://github.com/NoobCrow/portfolio)
+- [EDokan](https://github.com/NoobCrow/Project-CSE-2200) ([live demo](https://project-cse-2200-ui.vercel.app/))
+- [Portfolio](https://github.com/NoobCrow/portfolio) ([live site](https://portfolio-lac-omega-lepimsczrp.vercel.app/))
+- [Trendycart](https://github.com/NoobCrow/Trendycart) ([live demo](https://trendycart.vercel.app/))
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/labibfarhan) | [TryHackMe](https://tryhackme.com/p/labibfarhan285) | labibfarhan285@gmail.com
+[Portfolio](https://portfolio-lac-omega-lepimsczrp.vercel.app/) | [LinkedIn](https://linkedin.com/in/labibfarhan) | [TryHackMe](https://tryhackme.com/p/labibfarhan285) | labibfarhan285@gmail.com

@@ -11,9 +11,19 @@ Final-year CSE student at AUST, Dhaka, looking for a **Junior Penetration Tester
 
 ## Skills
 
-**Security:** Burp Suite, Nmap, Metasploit, SQLmap, Wireshark, Ghidra, OWASP Top 10
-
-**Code:** Python, JavaScript, Solidity, Docker, Linux
+| Area | Skills |
+|------|--------|
+| **Security tools** | Burp Suite, Nmap, Metasploit, SQLmap, Gobuster, ffuf, Wireshark, John the Ripper, Impacket, Ghidra, radare2, gdb/pwndbg, checksec, steghide |
+| **Web and API security** | OWASP Top 10, SQL injection, XSS, CSRF, SSRF, XXE, business logic flaws, JWT attacks, REST and GraphQL API security |
+| **Systems and infrastructure security** | Active Directory attacks, Windows privilege escalation, server misconfiguration, CVE / CVSS / EPSS |
+| **Reverse engineering and crypto** | Binary reverse engineering, steganography, applied cryptography (AES-GCM, HKDF) |
+| **Languages** | Python, JavaScript, Solidity, C++, C#, Dart, HTML, CSS, LaTeX |
+| **Web development** | React, Node.js, Express, MongoDB, Mongoose, Tailwind CSS, Vite, ASP.NET, JWT authentication, REST APIs |
+| **Mobile** | Flutter, Firebase |
+| **AI and machine learning** | PyTorch, OpenCV, YOLOv8, NCNN, ResNet50, EfficientNet, DenseNet, ViT, model ensembles, Grad-CAM++, LLM fine-tuning, reinforcement learning (Double DQN) |
+| **Blockchain** | Hardhat, Hyperledger Besu, smart contracts |
+| **Embedded** | Raspberry Pi, Picamera2, gpiozero |
+| **Platforms and tools** | Kali Linux, Windows, Docker, Raspberry Pi OS, Git, GitHub, Vercel |
 
 ## Projects
 

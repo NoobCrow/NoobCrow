@@ -1,6 +1,6 @@
 # Hi, I'm Farhan Labib
 
-Final-year CSE student at AUST, Dhaka, looking for a **Junior Penetration Tester** or **Cyber Security Analyst** role.
+Computer Science and Engineering graduate from AUST, Dhaka, looking for a **Junior Penetration Tester** or **Cyber Security Analyst** role.
 
 ## Highlights
 
